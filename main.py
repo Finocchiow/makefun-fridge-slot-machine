@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Hope Is a Slot Machine.
+"""Disappointment Doesn't Restock.
 
 One sentence, at most 180 characters: the message a smart fridge
 sends to the family group chat after its door is opened for the
-fourth time at 2 AM. The comedy is the gambler's logic of the
-midnight snack check — the leftovers have not changed since visit
-three, yet the handle gets pulled again on the chance that this
-time the fridge pays out.
+fourth time at 2 AM. The comedy is the fridge's verdict on the
+midnight snack check — the leftovers have not respawned, so the
+fourth visit is not hunger, only checking whether disappointment
+restocks. Final wording locked after team peer review.
 
 The judge reads the line from the output file, so the program
 writes it to entry.txt under MAKEFUN_OUTPUT_DIR when set, else
@@ -17,8 +17,9 @@ it. It reads no input, so it completes on empty stdin too.
 import os
 
 LINE = (
-    "Family, 2 AM visit four: the leftovers still haven't "
-    "respawned, but hope keeps pulling my handle like a slot machine."
+    "2 AM, opening number four: the leftovers still haven't respawned, "
+    "and at this point you're not hungry — you're just checking if "
+    "disappointment restocks."
 )
 
 
