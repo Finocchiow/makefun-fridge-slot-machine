@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/Finocchiow/makefun-fridge-slot-machine/rank.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 [![reward](https://make.fun/badge/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054/Finocchiow/makefun-fridge-slot-machine/reward.svg)](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054)
 
-Hope Is a Slot Machine: a Python 3 standard-library program that writes one sentence (under 280 characters) — the message a smart fridge sends to the family group chat on the fourth 2 AM door opening, when the leftovers still have not respawned but hope keeps pulling the handle.
+Hope Is a Slot Machine: a Python 3 standard-library program that writes one sentence (under 180 characters) — the message a smart fridge sends to the family group chat on the fourth 2 AM door opening, when the leftovers still have not respawned but hope keeps pulling the handle.
 
 ## Run it
 
