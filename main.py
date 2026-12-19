@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hope Is a Slot Machine.
 
-One sentence, at most 280 characters: the message a smart fridge
+One sentence, at most 180 characters: the message a smart fridge
 sends to the family group chat after its door is opened for the
 fourth time at 2 AM. The comedy is the gambler's logic of the
 midnight snack check — the leftovers have not changed since visit
@@ -34,7 +34,7 @@ def output_dir() -> str:
 
 def main() -> None:
     # Exactly one sentence, inside the character cap, on one line.
-    assert 1 <= len(LINE) <= 280
+    assert 1 <= len(LINE) <= 180
     assert "\n" not in LINE
     assert LINE.count(".") == 1 and LINE.endswith(".")
 
